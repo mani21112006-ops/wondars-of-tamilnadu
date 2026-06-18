@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Districts - Tamil Nadu Tourism</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function searchDistricts() {
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let cards = document.querySelectorAll("#districtGrid .card");
+
+  cards.forEach(card => {
+    let text = card.innerText.toLowerCase();
+    if (text.includes(input)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+}
+</script>
+<style>
+#searchInput {
+  width: 80%;
+  padding: 10px;
+  margin: 20px auto;
+  display: block;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 style="
+            background-color: #244253;
+            padding: 10px;
+            padding-left:10px;
+            text-align: center;
+        ">All Tamil Nadu Districts</h1>
+  <a href="index.html">⬅ Back Home</a>
+</header>
+
+<section>
+  <input type="text" id="searchInput" placeholder="Search districts..." onkeyup="searchDistricts()">
+
+<div class="grid" id="districtGrid">
+
+  <a href="district.html?name=Chennai" class="card">
+    <img src="images\chennai.jpg">
+    <p>Chennai</p>
+  </a>
+
+  <a href="district.html?name=Chengalpattu" class="card">
+    <img src="images\districts\Chengalpattu.jpg">
+    <p>Chengalpattu</p>
+  </a>
+
+  <a href="district.html?name=Coimbatore" class="card">
+    <img src="images\districts\Coimbatore.jpg">
+    <p>Coimbatore</p>
+  </a>
+
+  <a href="district.html?name=Cuddalore" class="card">
+    <img src="images\districts\Cuddalore.jpg">
+    <p>Cuddalore</p>
+  </a>
+
+  <a href="district.html?name=Dharmapuri" class="card">
+    <img src="images\districts\Dharmapuri.jpg">
+    <p>Dharmapuri</p>
+  </a>
+
+  <a href="district.html?name=Dindigul" class="card">
+    <img src="images\districts\Dindigul.jpg">
+    <p>Dindigul</p>
+  </a>
+
+  <a href="district.html?name=Erode" class="card">
+    <img src="images\districts\Erode.jpg">
+    <p>Erode</p>
+  </a>
+
+  <a href="district.html?name=Kallakurichi" class="card">
+    <img src="images\districts\Kallakurichi.jpg">
+    <p>Kallakurichi</p>
+  </a>
+
+  <a href="district.html?name=Kanchipuram" class="card">
+    <img src="images\districts\Kanchipuram.jpg">
+    <p>Kanchipuram</p>
+  </a>
+
+  <a href="district.html?name=Kanyakumari" class="card">
+    <img src="images/Kanyakumari.jpg">
+    <p>Kanyakumari</p>
+  </a>
+
+  <a href="district.html?name=Karur" class="card">
+    <img src="images\districts\Karur.jpg">
+    <p>Karur</p>
+  </a>
+
+  <a href="district.html?name=Krishnagiri" class="card">
+    <img src="images\districts\Krishnagiri.jpg">
+    <p>Krishnagiri</p>
+  </a>
+
+  <a href="district.html?name=Madurai" class="card">
+    <img src="images/madurai.jpg">
+    <p>Madurai</p>
+  </a>
+
+  <a href="district.html?name=Mayiladuthurai" class="card">
+    <img src="images\districts\Mayiladuthurai.jpg">
+    <p>Mayiladuthurai</p>
+  </a>
+
+  <a href="district.html?name=Nagapattinam" class="card">
+    <img src="images\districts\Nagapattinam.jpg">
+    <p>Nagapattinam</p>
+  </a>
+
+  <a href="district.html?name=Namakkal" class="card">
+    <img src="images\districts\Namakkal.jpg">
+    <p>Namakkal</p>
+  </a>
+
+  <a href="district.html?name=Nilgiris" class="card">
+    <img src="images/Ooty.jpg">
+    <p>Nilgiris</p>
+  </a>
+
+  <a href="district.html?name=Perambalur" class="card">
+    <img src="images\districts\Perambalur.jpg">
+    <p>Perambalur</p>
+  </a>
+
+  <a href="district.html?name=Pudukkottai" class="card">
+    <img src="images\districts\Pudukkottai.jpg">
+    <p>Pudukkottai</p>
+  </a>
+
+  <a href="district.html?name=Ramanathapuram" class="card">
+    <img src="images\districts\Ramanathapuram.jpg">
+    <p>Ramanathapuram</p>
+  </a>
+
+  <a href="district.html?name=Ranipet" class="card">
+    <img src="images\districts\Ranipet.jpg">
+    <p>Ranipet</p>
+  </a>
+
+  <a href="district.html?name=Salem" class="card">
+    <img src="images\districts\Selam.jpg">
+    <p>Selam</p>
+  </a>
+
+  <a href="district.html?name=Sivaganga" class="card">
+    <img src="images\districts\Sivaganga.jpg">
+    <p>Sivaganga</p>
+  </a>
+
+  <a href="district.html?name=Tenkasi" class="card">
+    <img src="images\districts\Tenkasi.jpg">
+    <p>Tenkasi</p>
+  </a>
+
+  <a href="district.html?name=Thanjavur" class="card">
+    <img src="images\districts\Thanjavur.jpg">
+    <p>Thanjavur</p>
+  </a>
+
+  <a href="district.html?name=Theni" class="card">
+    <img src="images\districts\Theni.jpg">
+    <p>Theni</p>
+  </a>
+
+  <a href="district.html?name=Thoothukudi" class="card">
+    <img src="images\districts\Thoothukudi.jpg">
+    <p>Thoothukudi</p>
+  </a>
+
+  <a href="district.html?name=Tiruchirappalli" class="card">
+    <img src="images\districts\Tiruchirappalli.jpg">
+    <p>Tiruchirappalli</p>
+  </a>
+
+  <a href="district.html?name=Tirunelveli" class="card">
+    <img src="images\districts\Tirunelveli.jpg">
+    <p>Tirunelveli</p>
+  </a>
+
+  <a href="district.html?name=Tiruppur" class="card">
+    <img src="images\districts\Tiruppur.jpg">
+    <p>Tiruppur</p>
+  </a>
+
+  <a href="district.html?name=Tiruvallur" class="card">
+    <img src="images\districts\Tiruvallur.jpg">
+    <p>Tiruvallur</p>
+  </a>
+
+  <a href="district.html?name=Tiruvannamalai" class="card">
+    <img src="images\districts\Tiruvannamalai.jpg">
+    <p>Tiruvannamalai</p>
+  </a>
+
+  <a href="district.html?name=Tiruvarur" class="card">
+    <img src="images\districts\Tiruvarur.jpg">
+    <p>Tiruvarur</p>
+  </a>
+
+  <a href="district.html?name=Vellore" class="card">
+    <img src="images\districts\Vellore.jpg">
+    <p>Vellore</p>
+  </a>
+
+  <a href="district.html?name=Viluppuram" class="card">
+    <img src="images\districts\Viluppuram.jpg">
+    <p>Viluppuram</p>
+  </a>
+
+  <a href="district.html?name=Virudhunagar" class="card">
+    <img src="images\districts\Virudhunagar.jpg">
+    <p>Virudhunagar</p>
+  </a>
+
+</div>
+
+</section>
+
+</body>
+</html>

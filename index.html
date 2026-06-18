@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style.css">
+<title>Tamil Nadu Tourism</title>
+
+<style>
+header {
+            background-color: #423535;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+  background: #a7537a;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: rgb(86, 189, 154);
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  background-image: url('D:\tamil nadu explore\images\tamilnadu.jpg') center/cover;
+  color: rgb(67, 64, 121);
+  text-align: center;
+  padding: 50px 20px;
+}
+
+
+/* Section */
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* Inputs */
+input {
+  padding: 10px;
+  width: 60%;
+}
+
+/* Cards */
+.card {
+  display: inline-block;
+  background: #eee;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Gallery */
+.gallery img {
+  width: 200px;
+  margin: 10px;
+  transition: 0.3s;
+}
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+/* Hotels */
+#hotelList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hotel-card {
+  width: 250px;
+  margin: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.hotel-card:hover {
+  transform: scale(1.05);
+}
+
+.hotel-card img {
+  width: 100%;  
+  height: 150px;
+  object-fit: cover;
+}
+
+.hotel-card button {
+  margin: 10px;
+  padding: 10px;
+  width: 90%;
+  background: #0077b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+#placesList {
+  display: flex;
+  gap: 45px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card p {
+  font-weight: bold;
+  padding: 10px;
+}
+
+/* Mobile */
+@media(max-width:600px){
+  input {
+    width: 90%;
+  }
+}
+</style>
+</head>
+
+<body>
+  <header>
+    <h1>Wondars Of Tamil Nadu</h1>
+    <p>The Land Of Temples</p>
+</header>
+
+
+<!-- Navbar -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#places">Places</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#map">Map</a>
+  <a href="#hotels">Hotels</a>
+  <a href="images\history.html">History</a>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <h1>Explore Tamil Nadu</h1>
+  <p>Temples • Hills • Beaches</p>
+</section>
+
+<!-- Places -->
+<section id="places">
+  <h2>Tourist Places</h2>
+  <input type="text" id="search" placeholder="Search places...">
+
+  <div id="placesList">
+  <a href="ooty.html" class="card">
+    <img src="images/Ooty.jpg" alt="Ooty">
+    <p>Ooty</p>
+    <p>A cool hill station in the Nilgiri Hills.
+Known for tea gardens and scenic beauty.</p>
+    </a>
+
+  <a href="madurai.html" class="card">
+    <img src="images/madurai.jpg" alt="Madurai">
+    <p>Madurai</p>
+    <p>Famous for the Meenakshi Amman Temple.
+         A historic city rich in Tamil culture.</p>
+  </a>
+
+  <a href="kanyakumari.html" class="card">
+    <img src="images/Kanyakumari.jpg"alt="Kanyakumari">
+    <p>Kanyakumari</p>
+    <p>The southern tip of India where three seas meet.
+Famous for the Vivekananda Rock Memorial.</p>
+  </a>
+
+  <a href="rameswaram.html" class="card">
+    <img src="images/Dhanuskodi - Rameshwaram.jpg" alt="Rameswaram">
+    <p>Rameswaram</p>
+    <p>A holy town with Ramanathaswamy Temple.
+Known for pilgrimage and beaches.</p>
+    </a>
+
+  <a href="chennai.html" class="card">
+    <img src="images/chennai.jpg"alt="Chennai">
+    <p>Chennai</p>
+    <p>Capital of Tamil Nadu with Marina Beach.
+A major cultural and economic hub.</p>
+    </a>
+    <a href="chennai.html" class="card">
+    <img src="images\districts\Coimbatore.jpg"alt="Chennai">
+    <p>Coimbatore</p>
+    <p>Capital of Tamil Nadu with Marina Beach.
+A major cultural and economic hub.</p>
+    </a>
+    <a href="chennai.html" class="card">
+    <img src="images\districts\Thanjavur.jpg"alt="Chennai">
+    <p>Thanjavur</p>
+    <p>Capital of Tamil Nadu with Marina Beach.
+A major cultural and economic hub.</p>
+    </a>
+    <a href="chennai.html" class="card">
+    <img src="images\districts\Tiruvannamalai.jpg"alt="Chennai">
+    <p>Tiruvannamalai</p>
+    <p>Capital of Tamil Nadu with Marina Beach.
+A major cultural and economic hub.</p>
+    </a>
+</div>
+</section>
+<section class="hero">
+  <h1>Tamil Nadu Tourism</h1>
+  <p>Explore Culture, Temples & Nature</p>
+  <a href="districts.html" class="btn">View All Districts</a>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="images\Tamil-Nadu-Mahabalipuram.jpg.jpeg">
+    <img src="images/thiruvalluvar-statue-.webp">
+    <img src="images/Nandi-bull-Kumbakonam-Gangakondacholapuram-Temple-India-Tamil.webp">
+    <img src="images/3988.jpeg">
+  </div>
+</section>
+
+<!-- Map -->
+<section id="map">
+  <h2>Location Map</h2>
+  <iframe 
+    src="https://www.google.com/maps?q=Tamil+Nadu&output=embed"
+    width="100%" height="300" style="border:0;">
+  </iframe>
+</section>
+
+<!-- Hotels -->
+<section id="hotels">
+  <h2>Popular Hotels</h2>
+  <input type="text" id="hotelSearch" placeholder="Search hotels...">
+
+  <div id="hotelList">
+
+    <a href="https://www.booking.com/luxury/city/in/udagamandalam.en-gb.html?aid=2014999&label=msn-MY%2AV2nIRmp43JWtRL4IZmw-80058346658014%3Atikwd-80058585322754%3Aloc-90%3Aneo%3Amte%3Alp150098%3Adec%3Acid578505468%3Aagid1280931604807459&utm_campaign=Best%20Hotels%20-%20India&utm_medium=cpc&utm_term=MY%2AV2nIRmp43JWtRL4IZmw&msclkid=7dfdc3e6efca1c4dd653aa24f721d9dc&utm_source=bing&utm_content=Ooty%20-%20UFI%3A-2113628&keep_landing=1&sid=7fdbf4ac1fa2cbb31f7e0dbd4775b9e6" class="hotel-card">
+      <img src="images/ooty hotal.jpg">
+      <h3>Ooty Hill Resort</h3>
+      <p>📍 Ooty</p>
+      <p>⭐ 4.5 | ₹3,500/night</p>
+      <button onclick="bookHotel('Ooty Hill Resort')">Book</button>
+    </a>
+
+    <a href="https://www.booking.com/searchresults.en-gb.html?ss=Madurai+Grand+Stay&ssne=Ooty&ssne_untouched=Ooty&theme_id=6&efdco=1&label=msn-MY*V2nIRmp43JWtRL4IZmw-80058346658014%3Atikwd-80058585322754%3Aloc-90%3Aneo%3Amte%3Alp150098%3Adec%3Acid578505468%3Aagid1280931604807459&sid=7fdbf4ac1fa2cbb31f7e0dbd4775b9e6&aid=2014999&lang=en-gb&sb=1&src_elem=sb&src=city&group_adults=2&no_rooms=1&group_children=0&sb_travel_purpose=leisure&sb_lp=1" class="hotel-card">
+      <img src="images/Hotel Gran Mahakam.jpg">
+      <h3>Madurai Grand Stay</h3>
+      <p>📍 Madurai</p>
+      <p>⭐ 4.2 | ₹2,500/night</p>
+      <button onclick="bookHotel('Madurai Grand Stay')">Book</button>
+    </a>
+
+    <a href="https://www.booking.com/searchresults.en-gb.html?ss=Madurai+Grand+Stay&ssne=Ooty&ssne_untouched=Ooty&theme_id=6&efdco=1&label=msn-MY*V2nIRmp43JWtRL4IZmw-80058346658014%3Atikwd-80058585322754%3Aloc-90%3Aneo%3Amte%3Alp150098%3Adec%3Acid578505468%3Aagid1280931604807459&sid=7fdbf4ac1fa2cbb31f7e0dbd4775b9e6&aid=2014999&lang=en-gb&sb=1&src_elem=sb&src=city&group_adults=2&no_rooms=1&group_children=0&sb_travel_purpose=leisure&sb_lp=1" class="hotel-card">
+      <img src="images/Kanyakumari.jpg">
+      <h3>Kanyakumari Beach Hotel</h3>
+      <p>📍 Kanyakumari</p>
+      <p>⭐ 4.3 | ₹3,000/night</p>
+      <button onclick="bookHotel('Kanyakumari Beach Hotel')">Book</button>
+    </a>
+
+    <a href="https://www.booking.com/searchresults.en-gb.html?ss=Rameswaram+Luxury+Inn&ssne=grand+stay&ssne_untouched=grand+stay&efdco=1&label=msn-MY*V2nIRmp43JWtRL4IZmw-80058346658014%3Atikwd-80058585322754%3Aloc-90%3Aneo%3Amte%3Alp150098%3Adec%3Acid578505468%3Aagid1280931604807459&sid=7fdbf4ac1fa2cbb31f7e0dbd4775b9e6&aid=2014999&lang=en-gb&sb=1&src_elem=sb&src=searchresults&dest_id=-2108896&dest_type=city&ac_position=0&ac_click_type=b&ac_langcode=xu&ac_suggestion_list_length=1&search_selected=true&search_pageview_id=8a2522d445860163&ac_meta=EgoKATUSBWNsYXNzEhQKAzIxOBINaG90ZWx0eXBlX25ldxoQOGEyNTIyZDQ0NTg2MDE2MyAAKAEyAnh1OhVSYW1lc3dhcmFtIEx1eHVyeSBJbm4%3D&nflt=ht_id%3D218%3Bclass%3D5&group_adults=2&no_rooms=1&group_children=0" class="hotel-card">
+      <img src="  images\Rameswaram hotal.jpg">
+      <h3>Rameswaram Luxury Inn</h3>
+      <p>📍 Rameswaram</p>
+      <p>⭐ 4.6 | ₹4,000/night</p>
+      <button onclick="bookHotel('Rameswaram Luxury Inn')">Book</button>
+    </a>
+
+  </div>
+
+  <p id="bookingMsg"></p>
+</section>
+
+<script>
+// Search Places
+document.getElementById("search").addEventListener("keyup", function() {
+  let filter = this.value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    card.style.display = card.textContent.toLowerCase().includes(filter)
+      ? "inline-block"
+      : "none";
+  });
+});
+
+// Search Hotels
+document.getElementById("hotelSearch").addEventListener("keyup", function() {
+  let filter = this.value.toLowerCase();
+  let hotels = document.querySelectorAll(".hotel-card");
+
+  hotels.forEach(hotel => {
+    hotel.style.display = hotel.textContent.toLowerCase().includes(filter)
+      ? "block"
+      : "none";
+  });
+});
+
+// Booking
+function bookHotel(name) {
+  document.getElementById("bookingMsg").innerText =
+    "Booking confirmed for " + name;
+}
+</script>
+
+</body>
+</html>

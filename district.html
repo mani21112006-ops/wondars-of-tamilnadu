@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>District Details</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1 style=" background-color: #423535;
+            color: white;
+            text-align: center;
+            padding: 20px;"  id="title">District</h1>
+  <a href="districts.html">⬅ Back</a>
+</header>
+
+<section>
+
+<img id="image" style="width:100%; max-width:600px; border-radius:10px;">
+
+<p id="desc"></p>
+
+<h3>📍 Location</h3>
+<iframe 
+    src="https://www.google.com/maps?q=Tamil+Nadu&output=embed"
+    width="100%" height="300" style="border:0;">
+  </iframe>
+
+</section>
+
+<script src="script.js"></script>
+<h2>⭐ Reviews</h2>
+
+<input type="text" id="userName" placeholder="Your Name">
+<br><br>
+
+<textarea id="userReview" placeholder="Write your review"></textarea>
+<br>
+
+<button onclick="addReview()">Submit Review</button>
+
+<div id="reviewList"></div>
+</body>
+</html>
